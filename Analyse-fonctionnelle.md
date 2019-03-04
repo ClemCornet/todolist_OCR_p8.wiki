@@ -30,7 +30,18 @@ Une fois le contenu modifié, il l'enregistre avec la touche **Entrée**
 
 
 ## Compléter une ou plusieurs tâche(s)
+Pour compléter une tâche, l'utilisateur doit cliquer sur la zone située à gauche du nom de la tâche.
+![terminer_tache](http://clementcornet.fr/projet8/img/terminer-une-tache/terminer_tache.png)
+Il a la possibilité de **compléter l'ensemble des tâches** de sa liste en cliquant sur la flèche de la zone d'ajout de tâche
+![ajout_all_taches](http://clementcornet.fr/projet8/img/terminer-les-taches-un-clic/completed_all_task.png)
 
 ## Filtrer les tâches selon leurs status
+Enfin, l'utilisateur peut filtrer sa liste de tâche en fonction des status (actives et complétée)
+_Affichage des tâches actives de la liste_
+![filter_taches_actives](http://clementcornet.fr/projet8/img/filtrer-une-tache/filtrer_tache_active.png)
+_Affichage des tâches complétées de la liste_
+![filter_taches_completee](http://clementcornet.fr/projet8/img/filtrer-une-tache/filtrer_tache_completed.png)
+_Affichage de toutes les tâches de la liste_
+![filter_all_taches](http://clementcornet.fr/projet8/img/filtrer-une-tache/filtrer_tache_all.png)
 
 
