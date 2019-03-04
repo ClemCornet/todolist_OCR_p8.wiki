@@ -2,6 +2,8 @@
 
 ## Sommaire
 
+Bienvenue sur le wiki de l'application Todo-List dans le cadre du parcours "Développeur d'application Frontend" d'OpenClassRooms.
+
 ### [Analyse fonctionnelle du projet](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Analyse-fonctionnelle)
 ### [Analyse technique du projet](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Analyse-technique)
 ### [Bugs, optimisation et tests unitaires](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Bugs,-optimisation-et-tests-unitaires)
