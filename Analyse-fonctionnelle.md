@@ -5,7 +5,7 @@ L'application permet de gérer une liste de tâches simplement. L'utilisateur pe
 * Supprimer une tâche
 * Modifier une tâche
 * Compléter une ou plusieurs tâche(s)
-* Filtrer les tâches selon leurs status
+* Filtrer les tâches selon leurs statuts
 
 ## Interface de l'application
 En lançant l'application l'utilisateur arrive sur un écran unique qui permet de gérer sa liste de tâches.
