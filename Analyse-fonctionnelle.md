@@ -22,6 +22,8 @@ L'utilisateur peut ajouter autant de tâches qu'il le souhaite
 ## Supprimer une tâche
 Une tâche peut-être supprimée en cliquant sur le bouton **X** de la tâche concernée 
 ![supprimer_tache](http://clementcornet.fr/projet8/img/supprimer-une-tache/supprimer_tache.png)
+Toutes les tâches avec le **status "complétée"** peuvent-être supprimées en une seule fois
+![clear_taches_completee](http://clementcornet.fr/projet8/img/effacer-taches-terminees/effacer_taches_completed.png)
 
 ## Modifier une tâche
 L'utilisateur a la possibilité de modifier une tâche déjà enregistrée en double cliquant sur celle-ci.
@@ -31,7 +33,7 @@ Une fois le contenu modifié, il l'enregistre avec la touche **Entrée**
 
 ## Compléter une ou plusieurs tâche(s)
 Pour compléter une tâche, l'utilisateur doit cliquer sur la zone située à gauche du nom de la tâche.
-![terminer_tache](http://clementcornet.fr/projet8/img/terminer-une-tache/terminer_tache.png)
+![terminer_tache](http://clementcornet.fr/projet8/img/terminer-une-tache/terminer_tache.png)  
 Il a la possibilité de **compléter l'ensemble des tâches** de sa liste en cliquant sur la flèche de la zone d'ajout de tâche
 ![ajout_all_taches](http://clementcornet.fr/projet8/img/terminer-les-taches-un-clic/completed_all_task.png)
 
