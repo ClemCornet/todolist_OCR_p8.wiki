@@ -1,11 +1,10 @@
 # Analyse fonctionnelle
-Test image
 
-![screen_ecran_accueil](http://clementcornet.fr/projet8/img/screen_ecran_accueil.png)
+L'application permet de gérer une liste de tâches. L'utilisateur peut :
+* Ajouter une tâche
+* Supprimer une tâche
+* Modifier une tâche
+* Compléter une ou plusieurs tâche(s)
+* Filtrer les tâches selon leurs status
 
-![screen_ajout_tache](http://clementcornet.fr/projet8/img/screen_add_task.png)
-
-![screen_ajout_tache](http://clementcornet.fr/projet8/img/screen_add_task_02.png)
-
-![screen_ajout_tache](http://clementcornet.fr/projet8/img/screen_add_task_03.png)
 
