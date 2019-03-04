@@ -22,7 +22,7 @@ L'utilisateur peut ajouter autant de tâches qu'il le souhaite
 ## Supprimer une tâche
 Une tâche peut-être supprimée en cliquant sur le bouton **X** de la tâche concernée 
 ![supprimer_tache](http://clementcornet.fr/projet8/img/supprimer-une-tache/supprimer_tache.png)
-Toutes les tâches avec le **status "complétée"** peuvent-être supprimées en une seule fois
+Toutes les tâches avec le **statut "complétée"** peuvent-être supprimées en une seule fois
 ![clear_taches_completee](http://clementcornet.fr/projet8/img/effacer-taches-terminees/effacer_taches_completed.png)
 
 ## Modifier une tâche
@@ -37,7 +37,7 @@ Pour compléter une tâche, l'utilisateur doit cliquer sur la zone située à ga
 Il a la possibilité de **compléter l'ensemble des tâches** de sa liste en cliquant sur la flèche de la zone d'ajout de tâche
 ![ajout_all_taches](http://clementcornet.fr/projet8/img/terminer-les-taches-un-clic/completed_all_task.png)
 
-## Filtrer les tâches selon leurs status
+## Filtrer les tâches selon leurs statuts
 Enfin, l'utilisateur peut filtrer sa liste de tâche en fonction des status (actives et complétée)
 _Affichage des tâches actives de la liste_
 ![filter_taches_actives](http://clementcornet.fr/projet8/img/filtrer-une-tache/filtrer_tache_active.png)
