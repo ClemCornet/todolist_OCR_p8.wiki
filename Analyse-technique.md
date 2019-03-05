@@ -2,4 +2,8 @@
 ## Arborescence du projet
 ![arborescence](http://clementcornet.fr/projet8/img/spec_techniques/arbo_projet.png)
 
-L'application est constituée d'un `index.html`, d'un dossier `js` contenant les fichiers javascript de l'application, d'un dossier `node_modules` pour les packages node (css et framework de test Jasmine) et d'un dossier `test` pour les tests unitaires de l'application.
+L'application est composée de : 
+* `index.html` , l'interface de l'application
+* dossier `js` contenant les fichiers javascript pour le fonctionnement de l'application
+* dossier `node_modules` pour les packages node (css et framework de test Jasmine) 
+* dossier `test` pour les tests unitaires de l'application
