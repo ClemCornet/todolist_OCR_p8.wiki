@@ -21,9 +21,16 @@ Ce fichier permet la simplification de la syntaxe javascript de certaines métho
 * `$parent` Récupère le parent d'un élément html
 * `NodeList.prototype.forEach = Array.prototype.forEach;` Simplification de la boucle `forEach` sur des éléments HTML (remplacement de la nodeList par un array)
 
-
-    
 ### App.js
+
+Fichier d'initialisation de l'application. Création de la base de données, du template, de la vue et du controller.
+
+`Toto(name)` Fonction qui initialise l'ensemble de l'application. Elle permet de créer une instance du model de la base de donnée. Les données pourront être ensuite stockées dans le store. Le template HTML est également créé et la vue est liée à celui-ci. Le controller pourra effectuer les opérations de CRUD en faisant le lien entre le model et la vue. 
+
+
+
+
+
 ### Controller.js
 ### Model.js
 ### Store.js
