@@ -11,6 +11,18 @@ L'application est composée de :
 ## Le Javascript de l'application
 
 ### Helpers.js
+
+Ce fichier permet la simplification de la syntaxe javascript de certaines méthodes. A l'aide de fonctions, il redéfini les appels et évite de charger une bibliothèque lourde comme JQuery :
+
+* `qs` Simplifie la méthode `querySelector` qui permet de retourner le premier élément dans le document correspondant au sélecteur 
+* `qsa`
+* `$on`
+* `$delegate`
+* `$parent`
+* `NodeList.prototype.forEach = Array.prototype.forEach;`
+
+
+    
 ### App.js
 ### Controller.js
 ### Model.js
