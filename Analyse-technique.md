@@ -33,19 +33,19 @@ Fichier d'initialisation de l'application. Création de la base de données, du 
 ### Store.js
 Fichier qui permet la création de la base de données de l'application. Le projet utilise l'API web `Storage` qui donne accès au stockage local `LocalStorage` du navigateur. Les données de la todolist vont être stockées grâce à ce système.
 
-`function Store(name, callback)`
-
-`Store.prototype.find` Créé une nouvelle base de données dans le `LocalStorage` du navigateur, si elle n'existe pas déjà. La base de données est un tableau d'objets qui représenterons les items de la todolist.
+* `function Store(name, callback)` Créé une nouvelle base de données dans le `LocalStorage` du navigateur, si elle n'existe pas déjà. La base de données est un tableau d'objets qui représenterons les items de la todolist.
 
 ![tableau_localstorage](http://clementcornet.fr/projet8/img/spec_techniques/screen_localstorage.png)
 
-`Store.prototype.findAll`
+* `Store.prototype.find` Permet de trouver un item dans la base à partir d'une propriété de celui-ci  
 
-`Store.prototype.save`
+* `Store.prototype.findAll` Récupère l'ensemble des items de la base de données (en parsant le tableau JSON du LocalStorage).
 
-`Store.prototype.remove`
+* `Store.prototype.save` Enregistre un nouvel item dans la base avec un **ID** unique. Si l'**ID** existe déjà, la fonction met à jour les propriétés de l'item. 
 
-`Store.prototype.drop`
+* `Store.prototype.remove` Supprime un item de la base de données d'après son **ID**
+
+* `Store.prototype.drop` Vide entièrement la base de données de tous les items.
 
 ### Model.js
 
