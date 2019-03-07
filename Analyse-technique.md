@@ -31,9 +31,25 @@ Fichier d'initialisation de l'application. Création de la base de données, du 
 
 
 ### Store.js
+Fichier qui permet la création de la base de données de l'application. Le projet utilise l'API web `Storage` qui donne accès au stockage local `LocalStorage` du navigateur. Les données de la todolist vont être stockées grâce à ce système.
 
+`function Store(name, callback)`
+
+`Store.prototype.find` Créé une nouvelle base de données dans le `LocalStorage` du navigateur, si elle n'existe pas déjà. La base de données est un tableau d'objets qui représenterons les items de la todolist.
+
+![tableau_localstorage](http://clementcornet.fr/projet8/img/spec_techniques/screen_localstorage.png)
+
+`Store.prototype.findAll`
+
+`Store.prototype.save`
+
+`Store.prototype.remove`
+
+`Store.prototype.drop`
 
 ### Model.js
+
+
 
 
 ### Template.js
