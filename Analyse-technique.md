@@ -61,6 +61,8 @@ Ce fichier créé un nouveau model de base de donnée. Il se connecte au `LocalS
 
 ### Template.js
 
+Ce fichier fourni le code HTML de l'application. 
+
 ### View.js
 
 ### Controller.js
