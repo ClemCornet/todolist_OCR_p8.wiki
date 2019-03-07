@@ -37,7 +37,7 @@ Fichier qui permet la création de la base de données de l'application. Le proj
 
 ![tableau_localstorage](http://clementcornet.fr/projet8/img/spec_techniques/screen_localstorage.png)
 
-* `Store.prototype.find` Permet de trouver un item dans la base à partir d'une propriété de celui-ci  
+* `Store.prototype.find` Permet de trouver un item dans la base à partir d'une propriété de celui-ci.  
 
 * `Store.prototype.findAll` Récupère l'ensemble des items de la base de données (en parsant le tableau JSON du LocalStorage).
 
@@ -48,8 +48,15 @@ Fichier qui permet la création de la base de données de l'application. Le proj
 * `Store.prototype.drop` Vide entièrement la base de données de tous les items.
 
 ### Model.js
+Ce fichier créé un nouveau model de base de donnée. Il se connecte au `LocalStorage` du navigateur par le biais de l'objet storage. Il utilisera les méthodes du fichier `Store.js` pour effectuer les opérations sur la base de données, qui seront appelées via la controller.
 
-
+* `Model` Créé une nouvelle instance de Model, d'après l'objet storage passé en paramètre.
+* `Model.prototype.create` Créé un nouveau model d'item pour la todo. Le model est enregistré dans le storage.     
+* `Model.prototype.read` Récupère un ou plusieurs models d'après leurs ID ou leurs propriétés.   
+* `Model.prototype.update` Mise à jour d'un model dans la base de données.
+* `Model.prototype.remove` Supprime un model du storage.  
+* `Model.prototype.removeAll` Supprime tous les models du storage.   
+* `Model.prototype.getCount` Permet de récupérer le nombre d'items total et le nombre d'items actifs et complétés dans la base.  
 
 
 ### Template.js
