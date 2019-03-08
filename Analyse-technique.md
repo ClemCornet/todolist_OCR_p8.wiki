@@ -61,9 +61,14 @@ Ce fichier créé un nouveau model de base de donnée. Il se connecte au `LocalS
 
 ### Template.js
 
-Ce fichier fourni le code HTML de l'application. 
+Ce fichier fourni le code HTML de l'application et injecte les données relatives à chaque item de la todolist. Le rendu s'effectue dans le fichier `View.js` via le controller.
 
-### View.js
+`function Template()` Fourni le template HTML de la todolist.
+`Template.prototype.show ` Permet d'injecter les données du LocalStorage dans le template html.
+`Template.prototype.itemCounter` Permet l'affichage du nombre de tâches actives.
+`Template.prototype.clearCompletedButton` Permet l'affichage ou non de bouton "Clear Completed". 
+
+### View.js 
 
 ### Controller.js
 
