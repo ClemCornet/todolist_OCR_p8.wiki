@@ -63,12 +63,28 @@ Ce fichier créé un nouveau model de base de donnée. Il se connecte au `LocalS
 
 Ce fichier fourni le code HTML de l'application et injecte les données relatives à chaque item de la todolist. Le rendu s'effectue dans le fichier `View.js` via le controller.
 
-`function Template()` Fourni le template HTML de la todolist.
-`Template.prototype.show ` Permet d'injecter les données du LocalStorage dans le template html.
-`Template.prototype.itemCounter` Permet l'affichage du nombre de tâches actives.
-`Template.prototype.clearCompletedButton` Permet l'affichage ou non de bouton "Clear Completed". 
+* `function Template()` Fourni le template HTML de la todolist.
+* `Template.prototype.show ` Permet d'injecter les données du LocalStorage dans le template html.
+* `Template.prototype.itemCounter` Permet l'affichage du nombre de tâches actives.
+* `Template.prototype.clearCompletedButton` Permet l'affichage ou non de bouton "Clear Completed". 
 
-### View.js 
+### View.js
+
+Le rendu visuel de l'application se situe dans ce fichier. Il fourni également les méthodes au controller lors des interactions de l'utilisateur avec l'interface. Les changements d'états du template html s'effectuent ici.
+
+* `function View` Récupère le template à utiliser et défini les éléments html dans des variables via les "helpers".
+* `View.prototype._removeItem` Supprime un item dans la liste suivant son ID.
+* `View.prototype._clearCompletedButton` Affiche ou dissimule le bouton "Clear Completed"
+* `View.prototype._setFilter` Met en surbrillance le filtre sélectionné selon l'url de la page.
+* `View.prototype._elementComplete` Permet de barrer une tâche complétée.
+* `View.prototype._editItem` Affiche l'input text qui permet d'éditer une tâche existante. 
+* `View.prototype._editItemDone` Restaure l'affichage initial d'une tâche après son édition.
+* `View.prototype.render`
+* `View.prototype._itemId`
+* `View.prototype._bindItemEditDone`
+* `View.prototype._bindItemEditCancel`
+* `View.prototype.bind`
+
 
 ### Controller.js
 
