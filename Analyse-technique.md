@@ -80,6 +80,17 @@ Le rendu visuel de l'application se situe dans ce fichier. Il fourni également 
 * `View.prototype._editItem` Affiche l'input text qui permet d'éditer une tâche existante. 
 * `View.prototype._editItemDone` Restaure l'affichage initial d'une tâche après son édition.
 * `View.prototype.render`
+  * `showEntries`
+  * `removeItem`
+  * `updateElementCount`
+  * `clearCompletedButton`
+  * `contentBlockVisibility`
+  * `toggleAll`
+  * `setFilter`
+  * `clearNewTodo`
+  * `elementComplete`
+  * `editItem`
+  * `editItemDone`
 * `View.prototype._itemId`
 * `View.prototype._bindItemEditDone`
 * `View.prototype._bindItemEditCancel`
@@ -88,5 +99,21 @@ Le rendu visuel de l'application se situe dans ce fichier. Il fourni également 
 
 ### Controller.js
 
+* `function Controller(model, view)`
+`Controller.prototype.setView`
+`Controller.prototype.showAll`
+`Controller.prototype.showActive`
+`Controller.prototype.showCompleted`
+`Controller.prototype.addItem`
+`Controller.prototype.editItem`
+`Controller.prototype.editItemSave`
+`Controller.prototype.editItemCancel`
+`Controller.prototype.removeItem`
+`Controller.prototype.removeCompletedItems`
+`Controller.prototype.toggleComplete`
+`Controller.prototype.toggleAll`
+`Controller.prototype._updateCount`
+`Controller.prototype._filter`
+`Controller.prototype._updateFilterState`
 
 
