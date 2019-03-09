@@ -70,28 +70,28 @@ Ce fichier fourni le code HTML de l'application et injecte les données relative
 
 ### View.js
 
-Le rendu visuel de l'application se situe dans ce fichier. Il fourni également les méthodes au controller lors des interactions de l'utilisateur avec l'interface. Les changements d'états du template html s'effectuent ici.
+Le rendu visuel de l'application se situe dans ce fichier. Il fourni les méthodes au controller pour l'affichage de l'interface. Les changements d'états du template html s'effectuent ici.
 
 * `function View` Récupère le template à utiliser et défini les éléments html dans des variables via les "helpers".
 * `View.prototype._removeItem` Supprime un item dans la liste suivant son ID.
-* `View.prototype._clearCompletedButton` Affiche ou dissimule le bouton "Clear Completed"
+* `View.prototype._clearCompletedButton` Affiche ou dissimule le bouton "Clear Completed".
 * `View.prototype._setFilter` Met en surbrillance le filtre sélectionné selon l'url de la page.
 * `View.prototype._elementComplete` Permet de barrer une tâche complétée.
 * `View.prototype._editItem` Affiche l'input text qui permet d'éditer une tâche existante. 
 * `View.prototype._editItemDone` Restaure l'affichage initial d'une tâche après son édition.
-* `View.prototype.render`
-  * `showEntries`
-  * `removeItem`
-  * `updateElementCount`
-  * `clearCompletedButton`
-  * `contentBlockVisibility`
-  * `toggleAll`
-  * `setFilter`
-  * `clearNewTodo`
-  * `elementComplete`
-  * `editItem`
-  * `editItemDone`
-* `View.prototype._itemId`
+* `View.prototype.render` Cette fonction est appelée via le controller. Elle prend en premier paramètre une fonction callback et en deuxième paramètre les données de la todolist.
+  * `showEntries` Insère le template html de la todolist avec les données associées.
+  * `removeItem` Supprime un item de la liste.
+  * `updateElementCount` Met à jour le nombre d'items dans la liste.
+  * `clearCompletedButton` Met à jour l'affichage du bouton "Clear Completed".
+  * `contentBlockVisibility` Affiche ou masque le footer en fonction de la présence ou non d'items dans la liste. 
+  * `toggleAll` Ajoute la statut "completed" à tous les items de la liste.
+  * `setFilter` Gère la surbrillance des filtres.
+  * `clearNewTodo` Vide l'input text pour ajouter une nouvelle tâche.
+  * `elementComplete`Gère l'affichage d'une tâche complétée.
+  * `editItem` Gère l'affichage d'une tâche en cours d'édition (affiche un input avec le titre de la tâche).
+  * `editItemDone` Gère l'affichage après l'édition d'une tâche (supprime l'input d'édition).
+* `View.prototype._itemId` Retourne l'ID d'une tâche.
 * `View.prototype._bindItemEditDone`
 * `View.prototype._bindItemEditCancel`
 * `View.prototype.bind`
@@ -100,20 +100,20 @@ Le rendu visuel de l'application se situe dans ce fichier. Il fourni également 
 ### Controller.js
 
 * `function Controller(model, view)`
-`Controller.prototype.setView`
-`Controller.prototype.showAll`
-`Controller.prototype.showActive`
-`Controller.prototype.showCompleted`
-`Controller.prototype.addItem`
-`Controller.prototype.editItem`
-`Controller.prototype.editItemSave`
-`Controller.prototype.editItemCancel`
-`Controller.prototype.removeItem`
-`Controller.prototype.removeCompletedItems`
-`Controller.prototype.toggleComplete`
-`Controller.prototype.toggleAll`
-`Controller.prototype._updateCount`
-`Controller.prototype._filter`
-`Controller.prototype._updateFilterState`
+* `Controller.prototype.setView`
+* `Controller.prototype.showAll`
+* `Controller.prototype.showActive`
+* `Controller.prototype.showCompleted`
+* `Controller.prototype.addItem`
+* `Controller.prototype.editItem`
+* `Controller.prototype.editItemSave`
+* `Controller.prototype.editItemCancel`
+* `Controller.prototype.removeItem`
+* `Controller.prototype.removeCompletedItems`
+* `Controller.prototype.toggleComplete`
+* `Controller.prototype.toggleAll`
+* `Controller.prototype._updateCount`
+* `Controller.prototype._filter`
+* `Controller.prototype._updateFilterState`
 
 
