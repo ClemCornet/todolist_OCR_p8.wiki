@@ -92,28 +92,28 @@ Le rendu visuel de l'application se situe dans ce fichier. Il fourni les méthod
   * `editItem` Gère l'affichage d'une tâche en cours d'édition (affiche un input avec le titre de la tâche).
   * `editItemDone` Gère l'affichage après l'édition d'une tâche (supprime l'input d'édition).
 * `View.prototype._itemId` Retourne l'ID d'une tâche.
-* `View.prototype._bindItemEditDone`
-* `View.prototype._bindItemEditCancel`
-* `View.prototype.bind`
-
+* `View.prototype._bindItemEditDone` Gère l'affichage à la perte du focus d'une tâche en édition.
+* `View.prototype._bindItemEditCancel`Gère l'affichage si une tâche en édition est annulée.
+* `View.prototype.bind` Gestionnaire d'événements qui permet le rendu en fonction des actions effectuées par l'utilisateur.
 
 ### Controller.js
+Ce fichier permet de faire le lien entre les données de la base (Model) et l'interface du site (View). Quand il y a une action de l'utilisateur, le controller permet de mettre à jour la base et l'interface.
 
-* `function Controller(model, view)`
-* `Controller.prototype.setView`
-* `Controller.prototype.showAll`
-* `Controller.prototype.showActive`
-* `Controller.prototype.showCompleted`
-* `Controller.prototype.addItem`
-* `Controller.prototype.editItem`
-* `Controller.prototype.editItemSave`
-* `Controller.prototype.editItemCancel`
-* `Controller.prototype.removeItem`
-* `Controller.prototype.removeCompletedItems`
-* `Controller.prototype.toggleComplete`
-* `Controller.prototype.toggleAll`
-* `Controller.prototype._updateCount`
-* `Controller.prototype._filter`
-* `Controller.prototype._updateFilterState`
+* `function Controller(model, view)` Cette fonction fait le lien entre le model et la view.
+* `Controller.prototype.setView` Initialise la view en fonction de l'url.
+* `Controller.prototype.showAll` Effectue le rendu de toutes les tâches dans la base
+* `Controller.prototype.showActive` Effectue le rendu de toutes les tâches actives dans la base
+* `Controller.prototype.showCompleted` Effectue le rendu de toutes les tâches complétées dans la base
+* `Controller.prototype.addItem` Ajoute une nouvelle tâche dans la base.
+* `Controller.prototype.editItem` Déclenche le mode édition d'une tâche.
+* `Controller.prototype.editItemSave` Enregistre une tâche modifiée dans la base et fait le rendu.
+* `Controller.prototype.editItemCancel` Annule la modification d'une tâche.
+* `Controller.prototype.removeItem` Supprime une tâche et effectue le rendu.
+* `Controller.prototype.removeCompletedItems` Supprime toutes les tâches complétées.
+* `Controller.prototype.toggleComplete` Complète ou active une tâche.
+* `Controller.prototype.toggleAll` Complète toutes les tâches.  
+* `Controller.prototype._updateCount` Met à jour le nombre de tâches dans la liste.
+* `Controller.prototype._filter` Filtre les tâches, en fonction de la route.
+* `Controller.prototype._updateFilterState` Mets en surbrillance le filtre en fonction de la route.
 
 
