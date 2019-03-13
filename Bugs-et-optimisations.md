@@ -16,8 +16,6 @@ Remplacé:<br/>
 Une autre solution consiste en supprimer l'algorithme de création d'ID et le remplacer par un `new Date().getTime()` :<br/>
 
 `else {
-
-// Assign an ID
     updateData.id = new Date().getTime();
     todos.push(updateData);
     localStorage[this._dbName] = JSON.stringify(data);
