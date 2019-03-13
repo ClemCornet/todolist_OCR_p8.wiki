@@ -25,3 +25,7 @@ Une autre solution consiste à supprimer complètement l'algorithme de création
 * Suppression du console.log() quand une tâche est supprimée (`controller.js`) :<br/>
 
 [On supprime la variable items, l'appel de la fonction model.read() et la boucle forEach](https://github.com/ClemCornet/todolist_OCR_p8/commit/3e53aa6602a462dfd4c00d16293712d7da0439b3#diff-ceb739c986db75454cd0d5c8f22f2928)
+
+* Suppression de la double boucle for dans la méthode qui permet de supprimer une tâche basé sur l'ID (`store.js`) :  <br/>
+
+[On compare l'ID passé en paramètre directement dans la boucle qui parcours le tableau des tâches.](https://github.com/ClemCornet/todolist_OCR_p8/commit/39b6e7c937461088014b83a5a4611e9d67172c1b#diff-33ff4b4d14285f8f3d55906c0416c235)
