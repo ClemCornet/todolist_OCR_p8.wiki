@@ -6,5 +6,5 @@ Bienvenue sur le wiki de l'application Todo-List dans le cadre du parcours "Dév
 
 ### [Analyse fonctionnelle du projet](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Analyse-fonctionnelle)
 ### [Analyse technique du projet](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Analyse-technique)
-### [Bugs et optimisations](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Bugs,-optimisation-et-tests-unitaires)
+### [Bugs et optimisations](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Bugs-et-optimisations)
 ### [Audit technique et fonctionnel de l'application](https://github.com/ClemCornet/todolist_OCR_p8/wiki/Audit-technique-et-fonctionnel)
