@@ -11,6 +11,8 @@ Remplacé:<br/>
 
 * Correction d'un bug qui peut engendrer la création d'une ID déjà existante liée à une tâche (`store.js`) :<br/>
 
+[ Création d'un test avec une boucle while pour vérifier que l'ID créée est bien unique.](https://github.com/ClemCornet/todolist_OCR_p8/commit/1b59b945fa0fb2817f538b82b1f81014dcdac2bb#diff-33ff4b4d14285f8f3d55906c0416c235)
+
 
 
 
