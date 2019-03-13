@@ -22,6 +22,6 @@ Une autre solution consiste à supprimer complètement l'algorithme de création
 
 [Suppression des deux boucles while et ajout d'un trim() au titre de la tâche](https://github.com/ClemCornet/todolist_OCR_p8/commit/10c461f8d61fc314709454e8801e73c2b8f05cc0#diff-ceb739c986db75454cd0d5c8f22f2928)
 
-* Suppression du console.log() quand une tâche est supprimée  :<br/>
+* Suppression du console.log() quand une tâche est supprimée (`controller.js`) :<br/>
 
 [On supprime la variable items, l'appel de la fonction model.read() et la boucle forEach](https://github.com/ClemCornet/todolist_OCR_p8/commit/3e53aa6602a462dfd4c00d16293712d7da0439b3#diff-ceb739c986db75454cd0d5c8f22f2928)
