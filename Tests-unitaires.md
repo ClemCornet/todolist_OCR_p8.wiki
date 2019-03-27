@@ -6,7 +6,7 @@
 
 2. Des **tests automatiques** avec le framework Jasmine étaient déjà écrits. D'autres étaient à compléter pour vérifier les cas suivants : 
 
-* Vérification de l'affichage des tâches au démarrage de l'application
+* [Vérification de l'affichage des tâches au démarrage de l'application](https://github.com/ClemCornet/todolist_OCR_p8/commit/8c6da05a0df09c587ba2e032a99cf79fbadfcb1a#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
 * 
 * 
 * 
