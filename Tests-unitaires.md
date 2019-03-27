@@ -9,8 +9,8 @@
 * [Vérification de l'affichage des tâches au démarrage de l'application](https://github.com/ClemCornet/todolist_OCR_p8/commit/8c6da05a0df09c587ba2e032a99cf79fbadfcb1a#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
 * [Vérification de l'affichage des tâches actives avec la route ('#/active')](https://github.com/ClemCornet/todolist_OCR_p8/commit/ea71584276f574352367a74cf3b928b243c54ec1#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
 * [Vérification de l'affichage des tâches complétées avec la route ('#/completed')](https://github.com/ClemCornet/todolist_OCR_p8/commit/24aaa24339ceb83402be10a28f2691c106f2d053#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
-* 
-* 
+* [Vérification de la surbrillance du filtre "All" à l'affichage par défaut](https://github.com/ClemCornet/todolist_OCR_p8/commit/6efb438417ac3043426ce73ea71f69f9cf9aa680#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
+* [Vérification de la surbrillance du filtre "Active" avec la route ('#/active') ](https://github.com/ClemCornet/todolist_OCR_p8/commit/d0da0bad49c9a38e26133fe0f34236f97f500809#diff-20ee35d451fc34c5e69aa7ed64c2b2d7)
 * 
 * 
 * 
