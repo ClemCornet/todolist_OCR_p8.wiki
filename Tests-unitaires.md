@@ -1,5 +1,7 @@
 # Tests unitaires
 
+![](http://clementcornet.fr/projet8/img/jasmine/screen_jasmine.png)
+
 1. Durant les **tests manuels**, 2 bugs ont été trouvés :
 * Erreur de syntaxe dans la déclaration de la fonction `addItem`
 * Un possible conflit d'ID identiques à la création d'une nouvelle tâche
