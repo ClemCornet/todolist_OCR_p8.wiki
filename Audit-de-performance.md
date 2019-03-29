@@ -6,6 +6,7 @@ L'audit a été effectué à l'aide des outils **dev tools** de Google Chrome (V
 
 
 ## Chargement de l'application
+![](http://clementcornet.fr/projet8/img/audit/myapp/loading/chargement.png)
 ## Performances de l'application en fonctionnement
 
 
