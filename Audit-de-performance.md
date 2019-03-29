@@ -7,6 +7,16 @@ L'audit a été effectué à l'aide des outils **dev tools** de Google Chrome (V
 
 ## Chargement de l'application
 ![](http://clementcornet.fr/projet8/img/audit/myapp/loading/chargement.png)
+
+* Nombre de requêtes : **13**
+* Transféré : **19.1KB**
+* Temps de transfert: **159ms**
+* Chargement du DOM: **156ms**
+* Page chargée en : **286ms**
+
+_A noter : 2 requêtes avec le status 404, dû à l'absence du fichier learn.json et du favicon_
+
+
 ## Performances de l'application en fonctionnement
 
 
