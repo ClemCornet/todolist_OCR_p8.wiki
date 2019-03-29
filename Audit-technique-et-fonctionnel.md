@@ -2,7 +2,12 @@
 
 
 ***
-## Notre application 
+## Notre application
+
+L'audit de performance de l'application révèle que la page se charge très rapidement, utilise peu de mémoire et affiche le contenu immédiatement. L'application est basée uniquement sur des ressources **HTML**, **CSS**, **vanilla Javascript**. Aucune librairie javascript, ni CSS n'est chargée. Pas de contenu multimédia annexe chargé (images, vidéos). Une police de caractère présente par défaut dans les systèmes d'exploitation est utilisée.
+
+L'audit a été effectué à l'aide des outils **dev tools** de Google Chrome (Version 73.0, 64bits) sur un ordinateur Windows 10. La page testée est hébergée sur un serveur mutualisé OVH à ce lien : https://clementcornet.fr/todo-list/
+
 
 ### Chargement de l'application
 ### Performances de l'application en fonctionnement
