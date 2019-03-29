@@ -18,7 +18,7 @@ _A noter : 2 requêtes avec le status 404, dû à l'absence du fichier learn.jso
 
 ![performance](http://clementcornet.fr/projet8/img/audit/myapp/loading/peformance.png)
 
-La majorité du temps de chargement est pris par les scripts JS (< 50%). Le chargement du HTML, le rendu et le painting prennent 20%.
+La majorité du temps de chargement est pris par les scripts JS (< 50%). Le chargement du HTML, le rendu et le painting prennent > 20%.
 
 ## Performances de l'application en fonctionnement
 
