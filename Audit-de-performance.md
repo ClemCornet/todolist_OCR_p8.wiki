@@ -16,6 +16,8 @@ L'audit a été effectué à l'aide des outils **dev tools** de Google Chrome (V
 
 _A noter : 2 requêtes avec le status 404, dû à l'absence du fichier learn.json et du favicon_
 
+![performance](http://clementcornet.fr/projet8/img/audit/myapp/loading/peformance.png)
+
 
 ## Performances de l'application en fonctionnement
 
