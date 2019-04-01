@@ -30,9 +30,9 @@ La mémoire requise par l'application est de **3mo**, ce qui convient à tous le
 Pour analyser l'application en fonctionnement, nous avons réalisé des opérations basiques d'utilisateur.
 
 **1. Écriture, ajout et suppression de 3 tâches**
-* script :
-* rendu : 
-* mémoire demandée : 
+* script : **27.5ms**
+* rendu : **18.5ms**
+* mémoire demandée : **>1%**
 
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/performance.png)
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/memory.png)
