@@ -29,10 +29,17 @@ La mémoire requise par l'application est de **3mo**, ce qui convient à tous le
 
 Pour analyser l'application en fonctionnement, nous avons réalisé des opérations basiques d'utilisateur.
 
-1. Écriture, ajout et suppression de 3 tâches
-2. Compléter une tâche
-3. Vider 3 tâches complétées
-4. Afficher successivement les vues "All", "Active" et "Completed" 
+**1. Écriture, ajout et suppression de 3 tâches**
+* script :
+* rendu : 
+* mémoire demandée : 
+
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/performance.png)
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/memory.png)
+
+**2. Compléter une tâche**
+**3. Vider 3 tâches complétées**
+**4. Afficher successivement les vues "All", "Active" et "Completed" **
 
 
 ***
