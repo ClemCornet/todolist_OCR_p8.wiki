@@ -18,7 +18,7 @@ _A noter : 2 requêtes avec le status 404, dû à l'absence du fichier learn.jso
 
 ![performance](http://clementcornet.fr/projet8/img/audit/myapp/loading/peformance.png)
 
-La majorité du temps de chargement est pris par les scripts JS (< 50%). Le chargement du HTML, le rendu et le painting prennent > 15%.
+La majorité du temps de chargement est pris par les scripts JS (< 50%). Le chargement du HTML, le rendu et le painting prennent < 15%.
 
 ![memory](http://clementcornet.fr/projet8/img/audit/myapp/loading/memory.png)
 
@@ -32,18 +32,40 @@ Pour analyser l'application en fonctionnement, nous avons réalisé des opérati
 **1. Écriture, ajout et suppression de 3 tâches**
 * script : **27.5ms**
 * rendu : **18.5ms**
-* mémoire demandée : **>1%**
+* mémoire demandée : **<2%**
 
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/performance.png)
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_01/memory.png)
 
 **2. Compléter une tâche**
-**3. Vider 3 tâches complétées**
-**4. Afficher successivement les vues "All", "Active" et "Completed" **
+* script : **7.8ms**
+* rendu : **7.2ms**
+* mémoire demandée : **<2%**
 
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_02/performance.png)
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_02/memory.png)
+
+**3. Vider 3 tâches complétées**
+* script : **10ms**
+* rendu : **2.6ms**
+* mémoire demandée : **<2%**
+
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_03/performance.png)
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_03/memory.png)
+
+**4. Afficher successivement les vues All, Active et Completed **
+* script : **13.8ms**
+* rendu : **16ms**
+* mémoire demandée : **<2%**
+
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_04/performance.png)
+![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_04/memory.png)
+
+**Conclusion :**
+
+L'application entièrement chargée nécessite des ressources minimales. Les tests effectués montrent une faible utilisation de la mémoire ainsi que des temps de script et de rendu très courts. Elle maintient la mémoire JS, la puissance de calcul et la mémoire GPU à un niveau bas et constant.
 
 ***
-
 
 # Application TodoListMe
 
