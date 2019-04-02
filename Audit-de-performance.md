@@ -90,5 +90,16 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 * Chargement du DOM: **799ms**
 * Page chargée en : **2.01s**
 
+![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/performance.png)
+
+
+![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/memory.png)
+
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 ## Comparaison des temps de chargement
 ## Pour & Contre  
