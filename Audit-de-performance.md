@@ -96,7 +96,7 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/memory.png)
 
 
-| | todo-list-app | todolistme
+| / | todo-list-app | todolistme
 | --- | --- |
 | Nombre de requêtes: | example 01 | example 02 |
 | Transféré: | example 01 | example 02 |
