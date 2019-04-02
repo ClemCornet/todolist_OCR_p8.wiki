@@ -81,5 +81,14 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 * Création d'un compte utilisateur
 
 ## Chargement de l'application
+
+![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/chargement.png)
+
+* Nombre de requêtes : **86**
+* Transféré : **179KB**
+* Temps de transfert: **1.43s**
+* Chargement du DOM: **799ms**
+* Page chargée en : **2.01s**
+
 ## Comparaison des temps de chargement
 ## Pour & Contre  
