@@ -96,12 +96,14 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/memory.png)
 
 
-| Stats | Todo-list-app | Todolistme |
+## Comparaison des temps de chargement
+
+| Command | Description |
 | --- | --- |
 | `git status` | List all *new or modified* files |
 | `git diff` | Show file differences that **haven't been** staged |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
 
-## Comparaison des temps de chargement
+
+
+
 ## Pour & Contre  
