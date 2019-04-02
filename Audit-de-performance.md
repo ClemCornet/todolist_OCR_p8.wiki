@@ -98,9 +98,11 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 
 ## Comparaison des temps de chargement
 
-| Command | Description |
-| --- | --- |
+| Ref | Todo list app | Todolistme |
+| --- | --- | --- |
 | `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+| `git diff` | Show file differences that **haven't been** staged |
 | `git diff` | Show file differences that **haven't been** staged |
 
 
