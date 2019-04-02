@@ -88,7 +88,7 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 * Transféré : **179KB**
 * Temps de transfert: **1.43s**
 * Chargement du DOM: **799ms**
-* Page chargée en : **2.01s**
+* Page chargée en: **2.01s**
 
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/performance.png)
 
@@ -96,10 +96,13 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/memory.png)
 
 
-| Command | Description |
+| | todo-list-app | todolistme
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Nombre de requêtes: | example 01 | example 02 |
+| Transféré: | example 01 | example 02 |
+| Temps de transfert: | example 01 | example 02 |
+| Chargement du DOM: | example 01 | example 02 |
+| Page chargée en: | example 01 | example 02 |
 
 ## Comparaison des temps de chargement
 ## Pour & Contre  
