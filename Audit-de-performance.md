@@ -100,10 +100,11 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 
 | Ref | Todo list app | Todolistme |
 | --- | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
-| `git diff` | Show file differences that **haven't been** staged |
-| `git diff` | Show file differences that **haven't been** staged |
+| Nombre de requêtes: | Example 01 | Example 02 |
+| Transféré: | Example 01 | Example 02 |
+| Temps de transfert: | Example 01 | Example 02 |
+| Chargement du DOM: | Example 01 | Example 02 |
+| Page chargée en: | Example 01 | Example 02 |
 
 
 
