@@ -53,7 +53,7 @@ Pour analyser l'application en fonctionnement, nous avons réalisé des opérati
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_03/performance.png)
 ![](http://clementcornet.fr/projet8/img/audit/myapp/operating/tache_03/memory.png)
 
-**4. Afficher successivement les vues All, Active et Completed **
+**4. Afficher successivement les vues All, Active et Completed**
 * script : **13.8ms**
 * rendu : **16ms**
 * mémoire demandée : **<2%**
@@ -68,6 +68,17 @@ L'application entièrement chargée nécessite des ressources minimales. Les tes
 ***
 
 # Application TodoListMe
+
+Le site [Todolistme](http://todolistme.net/) est également une solution de gestion de tâches, mais qui présente des fonctionnalités plus poussées. Son interface graphique est plus étoffée et le système de gestion de tâche plus évolué.
+Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
+
+* Barres de progression pour évaluer le nombre de tâches restantes et faites
+* Système de drag and drop pour compléter une tâche
+* Possibilité de planifier une tâche pour le jour suivant ou une date précise
+* Création de plusieurs listes de tâches
+* Création de catégories pour stocker des listes
+* Système de tri des tâches (Alphabétique, Date, Aléatoire)
+* Création d'un compte utilisateur
 
 ## Chargement de l'application
 ## Comparaison des temps de chargement
