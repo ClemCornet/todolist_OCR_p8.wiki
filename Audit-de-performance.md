@@ -98,13 +98,13 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 
 ## Comparaison des temps de chargement
 
-| Ref | Todo list app | Todolistme |
+|  | Todo list app | Todolistme |
 | --- | --- | --- |
-| Nombre de requêtes: | Example 01 | Example 02 |
-| Transféré: | Example 01 | Example 02 |
-| Temps de transfert: | Example 01 | Example 02 |
-| Chargement du DOM: | Example 01 | Example 02 |
-| Page chargée en: | Example 01 | Example 02 |
+| Nombre de requêtes: | **13** | **86** |
+| Transféré: | 19.1KB | 179KB |
+| Temps de transfert: | 159ms | 1.43s |
+| Chargement du DOM: | 156ms | 799ms |
+| Page chargée en: | 286ms | 2.01s |
 
 
 
