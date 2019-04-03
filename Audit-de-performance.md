@@ -22,7 +22,7 @@ La majorité du temps de chargement est pris par les scripts JS (< 50%). Le char
 
 ![memory](http://clementcornet.fr/projet8/img/audit/myapp/loading/memory.png)
 
-La mémoire requise par l'application est de **3mo**, ce qui convient à tous les types de périphériques.
+La mémoire requise par l'application est de **3MB**, ce qui convient à tous les types de périphériques.
 
 
 ## Performances de l'application en fonctionnement
@@ -91,10 +91,10 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 * Page chargée en: **2.01s**
 
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/performance.png)
-
+Les scripts JS occupent la majorité du temps de chargement (> 60%). Le chargement du HTML, le rendu et le painting prennent 15%.
 
 ![](http://clementcornet.fr/projet8/img/audit/todolistme/loading/memory.png)
-
+Pour démarrer l'application nécessite en moyenne **12MB** de mémoire.
 
 ## Comparaison des temps de chargement
 
@@ -107,6 +107,39 @@ Parmi les fonctionnalités supplémentaires nous pouvons retrouver :
 | Page chargée en: | 286ms | 2.01s |
 
 
+## Comparaison des deux applications :
+
+En conclusion, les deux applications de gestion de tâches sont diffèrent sur beaucoup de points. Notre application est offre des
+
+### Todo-list-app
+
+**AVANTAGES**
+
+* Example 01
+* Example 01
+* Example 01
 
 
-## Pour & Contre  
+**INCONVÉNIENTS**
+
+* Example 01
+* Example 01
+* Example 01
+
+### Todolistme
+
+
+**AVANTAGES**
+
+* Example 01
+* Example 01
+* Example 01
+
+
+**INCONVÉNIENTS**
+
+* Example 01
+* Example 01
+* Example 01
+
+
