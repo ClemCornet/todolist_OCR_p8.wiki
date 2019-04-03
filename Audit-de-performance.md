@@ -107,39 +107,45 @@ Pour démarrer l'application nécessite en moyenne **12MB** de mémoire.
 | Page chargée en: | 286ms | 2.01s |
 
 
-## Comparaison des deux applications :
+## Conclusion
 
 En conclusion, les deux applications de gestion de tâches sont diffèrent sur beaucoup de points. Notre application est offre des
 
 ### Todo-list-app
 
-**AVANTAGES**
+**Avantages (+)**
 
-* Example 01
-* Example 01
-* Example 01
+* Temps de chargement très rapides
+* Application très performante en fonctionnement
+* Usage du vanilla JS sans bibliothèque externe
+* Modèle MVC très bien structuré et facile à "scaler"
+* Code très bien documenté
+* Design de l'interface épuré
 
+**Inconvénients (-)**
 
-**INCONVÉNIENTS**
-
-* Example 01
-* Example 01
-* Example 01
+* Fonctionnalités limitées
+* Stockage des tâches dans le storage du navigateur
+* Pas de système de base de données externe
 
 ### Todolistme
 
 
-**AVANTAGES**
+**Avantages (+)**
 
-* Example 01
-* Example 01
-* Example 01
+* Nombreuses fonctionnalités pour la gestion des tâches
+* Interface évoluée
+* Possibilité de stocker les tâches sur un serveur
 
 
-**INCONVÉNIENTS**
+**Inconvénients (-)**
 
-* Example 01
-* Example 01
-* Example 01
+* Temps de chargement
+* Consommation de la mémoire 
+* Performance globale fortement impactée par le Javascript
+* Utilisation de la bibliothèque Jquery (lourde)
+* Beaucoup de script tiers chargés (Tags de publicité etc...)
+
+
 
 
