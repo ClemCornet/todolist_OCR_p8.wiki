@@ -10,6 +10,10 @@ L'application est composée de :
 
 ## Le Javascript de l'application
 
+L'architecture de l'application est basée sur le **modèle MVC:** 
+![model_mvc](http://clementcornet.fr/projet8/img/controller.js.jpg)
+
+
 ### Helpers.js
 
 Ce fichier permet la simplification de la syntaxe javascript de certaines méthodes. A l'aide de fonctions, il redéfini les appels et évite de charger une bibliothèque lourde comme JQuery :
