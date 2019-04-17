@@ -109,7 +109,7 @@ Pour démarrer l'application nécessite en moyenne **12MB** de mémoire.
 
 ## Conclusion
 
-En conclusion, les deux applications de gestion de tâches sont diffèrent sur beaucoup de points. Notre application est offre des
+En conclusion, les deux applications de gestion de tâches sont différentes sur beaucoup de points. Notre application offre des performances largement supérieures à celle de notre concurrent. En contre-partie, l'interface et les fonctionnalités offertes sont limitées.
 
 ### Todo-list-app
 
